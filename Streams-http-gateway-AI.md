@@ -3,24 +3,24 @@ If you want more detailed informations regarding streams-http-gateway, check the
 ## Preparation
 Install Rust if you don't have it already, find the instructions here https://www.rust-lang.org/tools/install
 
-'curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh'
+`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 
 Make sure you also have the build dependencies installed, if not run:
-'
-sudo apt install build-essential
-sudo apt install pkg-config
-sudo apt install libssl-dev
-sudo apt update
-'
+
+`sudo apt install build-essential`
+`sudo apt install pkg-config`
+`sudo apt install libssl-dev`
+`sudo apt update`
+
 ## Installing the streams-gateway
 
 Download the Repository:
 
-git clone https://github.com/iot2tangle/Streams-http-gateway.git
+`git clone https://github.com/iot2tangle/Streams-http-gateway.git`
 
 Configure the streams-gateway:
 
-nano config.json
+`nano config.json`
 
 Set the device_names to whitelist the values specified in the configuration file of the Devices.
 Change port, node, mwm, local_pow if needed
@@ -30,15 +30,15 @@ Change port, node, mwm, local_pow if needed
 
 Run the streams-gateway:
 
-cargo run --release
+`cargo run --release`
 
 This starts the server which will forward messages from the devices to the Tangle
 
 The Output will be something like this:
 
->> Starting....
+`>> Starting....`
 
->> Listening on http://0.0.0.0:8080
+`>> Listening on http://0.0.0.0:8080`
 
 
 After installing and running streams, there will be a port, 8080 by default listening for messages.
