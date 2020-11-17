@@ -73,7 +73,11 @@ Host: <KEEPY_IP>:3002
 Content-Type: application/json
 
 { "iot2tangle": 
-[ { "sensor":"Address", "data": [ { "name": "Tangle vida" } ] } ,
+[ { "sensor":"Address", "data": [ { "name": "Tangle street" } ] } ,
 {"sensor": "Camera","data":[{"cars":"2","pedestrians":"3","scooters":"0","accidents":"0"}]}],
  "device": "YOURDEVICE_ID_IN_CONFIG.JS_FILE", "timestamp": 0  }
 ```
+
+The objects to detect and the device ID will be set using the dashboard of the device, it will not be neccesary to hard code these parameters.
+
+The only parameter that is not configurable is the name of the street, if you want to change it in the file tasks.c the string **startTangleBody**
