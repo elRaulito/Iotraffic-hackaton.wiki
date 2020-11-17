@@ -45,6 +45,7 @@ The Output will be something like this:
 
 `>> Listening on http://0.0.0.0:8080`
 
+## AICAM
 
 After installing and running streams, there will be a port, 8080 by default listening for messages.
 These messages will be posted on the tangle and will be available [here](https://explorer.iot2tangle.io/) with the channel id.
