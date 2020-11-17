@@ -37,3 +37,37 @@ it will be pretty long but dont' worry esp32 will deal with it"
 }'
 
 ```
+
+The response will be like this
+
+```
+[
+    {
+        "bbox": [
+            12.013011932373047,
+            28.14077541232109,
+            323.8699836730957,
+            224.03340235352516
+        ],
+        "class": "bicycle",
+        "score": 0.931533932685852
+    },
+    {
+        "bbox": [
+            73.09247589111328,
+            1.23288094997406,
+            176.43450164794922,
+            142.04309940338135
+        ],
+        "class": "person",
+        "score": 0.557381808757782
+    }
+]
+```
+
+## AICAM
+
+AIcam will take pictures in jpeg, the image will be encoded in base64 and sent to MyPersonalAI port.
+
+
+
