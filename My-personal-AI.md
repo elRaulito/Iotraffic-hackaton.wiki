@@ -1,5 +1,5 @@
 At the beginning of this project the object detection system that was used was [Google Cloud Vision](https://cloud.google.com/vision/).
-This is a powerful AI system that can detect objects, give labels to the images and much more. Unfortunately it's a pay to use API and therefore it projects like this could be a limit in the prototype stage.
+This is a powerful AI system that can detect objects, give labels to the images and much more. Unfortunately it's a pay to use API and therefore in projects like this could be a limit in the prototype stage.
 
 Google cloud vision was tested and working 100% with this project.
 
