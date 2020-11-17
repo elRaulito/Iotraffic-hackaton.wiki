@@ -9,7 +9,7 @@
   * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-AI)
   * [MypersonalAI](https://github.com/elRaulito/Iotraffic-hackaton/wiki/My-personal-AI)
   * Firmware
-    * Build and flash
+    * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-AICAM)
     * Code analyze
 * Let's go
 
