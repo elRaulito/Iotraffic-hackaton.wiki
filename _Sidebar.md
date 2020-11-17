@@ -5,7 +5,7 @@
   * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM_AICAM)
   * [Connections](https://github.com/elRaulito/Iotraffic-hackaton/wiki/CONNECTIONS_AICAM)
 * Software
-  * Streams-http-gateway
+  * [Streams-http-gateway](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Streams-http-gateway-AI)
   * Keepy
   * MypersonalAI
   * Firmware
