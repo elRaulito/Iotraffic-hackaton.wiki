@@ -1,1 +1,15 @@
 ## Building the firmware
+
+**To build the firmware it is mandatory to have ESP-IDF 4.0**, version above or below could not compile the project.
+
+After installing it open esp-idf and run the following command in the AIcam folder
+
+`idf.py all`
+
+Now it it possible to flash the firmware into the board with the command
+
+`idf.py flash`
+
+if it does not detect automatically the COM PORT use the command
+
+`idf.py -p COM1 flash`
