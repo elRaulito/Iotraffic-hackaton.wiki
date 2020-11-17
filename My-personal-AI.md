@@ -64,17 +64,19 @@ The response will be like this
     }
 ]
 ```
-The bbox parameter has 4 parameters, the first 2 are x and y coordinates of the box containing the object, the other two elements are the width and length.
+The _bbox_ parameter has 4 elements, the first 2 are x and y coordinates of the box containing the object, the other two elements are the width and length.
 
-Class is the object.
+_Class_ is the object.
 
-Score is the probability of being correct.
+_Score_ is the probability of being correct.
 
 ## AICAM
 
 AIcam will take pictures in jpeg, the image will be encoded in base64 and sent to MyPersonalAI port.
 The answer will be analyzed and each object will be counted.
 The number of times that the string "person" is detected in the response is the numbers of persons in the image.
+
+
 
 
 
