@@ -1,0 +1,7 @@
+At the beginning of this project the object detection system that was used was [Google Cloud Vision](https://cloud.google.com/vision/).
+This is a powerful AI system that can detect objects, give labels to the images and much more. Unfortunately it's a pay to use API and therefore it projects like this could be a limit in the prototype stage.
+
+Google cloud vision was tested and working 100% with this project.
+
+In order to allow to everyone to play with AI it was used a **Tensorflow** model, called _coco-ssd_, this model is more limited than google one but for this project it suits perfect.
+Capable of detecting more than 80 objects like cars, dogs, cats, persons and bicycle.
