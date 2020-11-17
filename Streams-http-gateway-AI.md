@@ -8,8 +8,11 @@ Install Rust if you don't have it already, find the instructions here https://ww
 Make sure you also have the build dependencies installed, if not run:
 
 `sudo apt install build-essential`
+
 `sudo apt install pkg-config`
+
 `sudo apt install libssl-dev`
+
 `sudo apt update`
 
 ## Installing the streams-gateway
