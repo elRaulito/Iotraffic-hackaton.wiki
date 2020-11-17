@@ -18,11 +18,11 @@ Have you ever been stuck in the traffic? Risking to miss your flight, that impor
 And sometimes this is just for a bad traffic light!
 
 The first electric traffic light was created in 1914, and technology behind it is almost the same. 
-The timing is of each traffic light is evaluated according to some hypothetical estimates, but during the day the traffic is not the same therefore 
+The timing of each traffic light is evaluated according to some estimates, but during the day the traffic is not the same therefore 
 many times we get a red light even if there are no cars except us.
 This causes traffic, stress and more pollution.
 
-Or what happens if an accident occurs and there's nobody to call the ambulance? How can we save those lives?
+What happens if an accident occurs and there's nobody to call the ambulance? How can we save those lives?
 
 Modern problems require modern solutions.
 
