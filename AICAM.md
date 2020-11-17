@@ -9,5 +9,8 @@ The board does not have a usb port therefore it is mandatory to use a supply mod
 
 ## Why esp32? 
 
-ESP32 has the capability to host some files in flash memory, like .html, .css and .js. In this way it is possible to generate an offline website that can be used to set the parameters for the code.
+**ESP32** has the capability to host some files in flash memory, like .html, .css and .js. In this way it is possible to generate an offline website that can be used to set the parameters for the code.
 
+ESP32 can be used as _Access Point_ generating a wifi or as _STA_ mode connecting to an available wifi.
+
+Furthermore the price of an esp32 compared to the features of this modules is a great advantage.
