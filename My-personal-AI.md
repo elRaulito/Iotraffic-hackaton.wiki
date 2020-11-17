@@ -32,8 +32,8 @@ You can select any image you want to test, encode it in base64 with tools like [
 curl --location --request POST 'http://<YOUR_DEVICE_IP>:3000/image' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-    "image": "/9j/4AAQSkZJRgABAQE...this string will be the image encoded in base64 in plain text..
-it will be pretty long but dont' worry esp32 will deal with it...VJtdRsYd7i2q8AOgwA1/85//2Q=="
+    "image": "this string will be the image encoded in base64 in plain text..
+it will be pretty long but dont' worry esp32 will deal with it"
 }'
 
 ```
