@@ -32,7 +32,7 @@ You can select any image you want to test, encode it in base64 with tools like [
 curl --location --request POST 'http://<YOUR_DEVICE_IP>:3000/image' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-    "image": "image encoded in base64 in plain text"
+    "image": "/9j/4AAQSkZJRgABAQE...image encoded in base64 in plain text...VJtdRsYd7i2q8AOgwA1/85//2Q=="
 }'
 
 ```
