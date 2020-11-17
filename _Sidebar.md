@@ -2,7 +2,7 @@
 
 ## [AIcam](https://github.com/elRaulito/Iotraffic-hackaton/wiki/AICAM)
 * Hardware
-  * BOM
+  * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM_AICAM)
   * Connections
 * Software
   * Streams-http-gateway
