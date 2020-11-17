@@ -10,5 +10,16 @@ The package used for using tensorflow in js is **@tensorflow/tfjs**, it is possi
 
 ## How to install it?
 
-download the folder MypersonalAI
+download the folder project 
 
+`git clone https://github.com/elRaulito/Iotraffic-hackaton.git`
+
+Inside MyPersonalAI folder run the command
+
+`npm install`
+
+and run the .js AI with the command 
+
+`node index.js`
+
+The server is started listening on http://localhost:3000
