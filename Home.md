@@ -11,5 +11,9 @@ IOTA streams are used to pubbish data in the ledger and get them back, in this w
 
 ## The Problem
 
+Have you ever been stuck in the traffic? Risking to miss your flight, that important appointment or something else?
+
+And sometimes this is just for a bad traffic light!
+
 ## The solution and the product
 
