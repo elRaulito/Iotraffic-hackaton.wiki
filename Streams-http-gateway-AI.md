@@ -51,3 +51,5 @@ ESP-32 will not send messages directly to streams, why?
 Keepy will be used as buffer, in this way it will be easy to access to messages reading just the last one instead of filtering all the data in the channel.
 
 AIcam will not read any message on the tangle but using keepy will make the work easier for IoTraffic. 
+
+**Streams must be active while running the program otherwise keepy will not be able to post any message**
