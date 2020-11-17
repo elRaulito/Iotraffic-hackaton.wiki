@@ -1,6 +1,9 @@
 ## Building and flashing the firmware
 
-**To build the firmware it is mandatory to have ESP-IDF 4.0**, version above or below could not compile the project.
+**To build the firmware it is mandatory to have [esp-idf 4.0](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#step-2-get-esp-idf)**, version above or below could not compile the project.
+
+It is also required [esp32-camera](https://github.com/espressif/esp32-camera) library to compile the project.
+
 
 After installing it open esp-idf and run the following command in the AIcam folder
 
