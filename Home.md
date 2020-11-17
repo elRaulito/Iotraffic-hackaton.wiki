@@ -26,5 +26,16 @@ What happens if an accident occurs and there's nobody to call the ambulance? How
 
 Modern problems require modern solutions.
 
-## The solution and the product
+## The Solution 
+
+Thanks to the development of technology we can use a neural network trained to recognize cars, animals, persons in order to count them in a frame coming from a camera.
+This can be used to detect:
+
+* road holes
+* accidents
+* traffic 
+* crimes
+
+AIcam is the first component of a smart city, a camera capable of detectind an store the data collected in the Tangle of IOTA.
+
 
