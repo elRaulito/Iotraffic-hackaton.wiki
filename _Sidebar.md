@@ -11,7 +11,7 @@
   * Firmware
     * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-AICAM)
     * [Code analyze](https://github.com/elRaulito/Iotraffic-hackaton/wiki/CODE-AI)
-* Let's go
+* [Let's go](https://github.com/elRaulito/Iotraffic-hackaton/wiki/RUN-AI)
 
 
 ## IoTraffic
