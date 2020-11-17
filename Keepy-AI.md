@@ -81,3 +81,5 @@ Content-Type: application/json
 The objects to detect and the device ID will be set using the dashboard of the device, it will not be neccesary to hard code these parameters.
 
 The only parameter that is not configurable is the name of the street, if you want to change it in the file tasks.c the string **startTangleBody**
+
+You can use postman to test if streams is working properly with keepy.
