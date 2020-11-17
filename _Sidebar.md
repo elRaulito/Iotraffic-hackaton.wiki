@@ -19,6 +19,11 @@
   * BOM
   * Connections
 * Software
+  * Streams-http-gateway
+  * Keepy
+  * Firmware
+    * Build and flash
+    * Code analyze
 * Let's go
 
 ## Autovelox
@@ -26,4 +31,9 @@
   * BOM
   * Connections
 * Software
+  * Streams-http-gateway
+  * Keepy
+  * Firmware
+    * Build and flash
+    * Code analyze
 * Let's go
