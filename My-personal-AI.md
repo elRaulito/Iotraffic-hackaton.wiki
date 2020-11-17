@@ -23,3 +23,16 @@ and run the .js AI with the command
 `node index.js`
 
 The server is started listening on http://localhost:3000
+
+## How to make a request?
+
+You can select any image you want to test, encode it in base64 with tools like [this](https://base64.guru/converter/encode/image) Make the request using any device or Postman.
+
+```
+curl --location --request POST 'http://<YOUR_DEVICE_IP>:3000/image' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "image": "image encoded in base64 in plain text"
+}'
+
+```
