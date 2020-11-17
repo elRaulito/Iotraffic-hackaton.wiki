@@ -1,6 +1,6 @@
 # IoTraffic
 
-image::https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/cover.png[cover]
+![cover](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/cover.png)
 
 ## Introduction
 
