@@ -36,6 +36,6 @@ This can be used to detect:
 * traffic 
 * crimes
 
-AIcam is the first component of a smart city, a camera capable of detectind an store the data collected in the Tangle of IOTA.
+AIcam is the first component of a smart city, a camera capable of detecting and store the data collected in the Tangle of IOTA.
 
 
