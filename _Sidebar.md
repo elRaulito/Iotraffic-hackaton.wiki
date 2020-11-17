@@ -6,7 +6,7 @@
   * [Connections](https://github.com/elRaulito/Iotraffic-hackaton/wiki/CONNECTIONS_AICAM)
 * Software
   * [Streams-http-gateway](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Streams-http-gateway-AI)
-  * Keepy
+  * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-AI)
   * MypersonalAI
   * Firmware
     * Build and flash
