@@ -1,1 +1,10 @@
 ## Flowchart
+
+## Code
+The code is divided in the following libraries:
+
+* camera.h With the functions to start the camera and take the pictures
+* connect.h With the functions to connect as AP or STA
+* fetch.h To make REST requests
+* server.h The library that routes the dashboard requests 
+* tasks.h The library that defines the function that is executed continously
