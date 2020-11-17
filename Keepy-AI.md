@@ -26,6 +26,7 @@ sudo ufw allow 3002
 Get the Keepy repository from the I2T Hub
 
 `git clone https://github.com/iot2tangle/Keepy.git`
+
 Head to the Keepy directory and edit the keepy.sql file to setup your mysql user and password. By default the user is keepy but you can change that.
 ```
 CREATE USER 'keepy'@'localhost' IDENTIFIED BY 'your_password';
@@ -35,12 +36,15 @@ ALTER USER 'keepy'@localhost IDENTIFIED WITH mysql_native_password BY 'your_pass
 Once all the mysql related changes are done, run this command to import the database and tables needed by Keepy (it will ask for the mysql root password you set during the mysql_secure_installation configuration)
 
 `sudo mysql -u root -p < keepy.sql`
+
 Edit the database-config.js to provide the correct database name (by default, "keepy"), mysql user and password.
 
 `nano database-config.js`
+
 Run npm install to get all the needed Nodejs modules.
 
 `npm install` 
+
 Edit the .env.example file and set your Streams Gateway URL, port and endpoint.
 
 ```
@@ -50,9 +54,11 @@ GATEWAY_URL=http://YOUR_GW_IP:8080/sensor_data
 Then rename .env.example to .env to launch Keepy with the necessary ENV variables.
 
 `mv .env.example .env`
+
 Finally, run Keepy!
 
 `node keepy.js`
+
 You can now send POST/GET requests with your sensors data formatted with the I2T Standard to Keepy. Check the Endpoints section coming next to learn more about it.
 
 `http://YOUR_KEEPY_HOST:3002/messages`
