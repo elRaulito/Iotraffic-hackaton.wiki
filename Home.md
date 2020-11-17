@@ -6,7 +6,9 @@
 
 We are in 2020, and new edgy technologies are at the sight of everyone. This project wants to combine the benefits of a DLT with the power of AI.
 This project is not intended just as experiment, it could have a deep impact in the real world and improve the life of everyone.
+
 As ecosystem for the AI it is used Tensorflow, if you are new to AI and machine learning there are tons of videos and papers that can help you to understand how it works, you don't need to fully understand AI to build and run this project.
+
 IOTA streams are used to pubbish data in the ledger and get them back, in this way we can simulate a cloud database. As for the AI you don't need to fully understand IOTA protocol to run this project. This wiki is intended as detailed guide to fully understand the vision of the project.
 
 ## The Problem
@@ -14,6 +16,8 @@ IOTA streams are used to pubbish data in the ledger and get them back, in this w
 Have you ever been stuck in the traffic? Risking to miss your flight, that important appointment or something else?
 
 And sometimes this is just for a bad traffic light!
+
+The first electric traffic light was created in 1914, and technology behind it is almost the same. 
 
 ## The solution and the product
 
