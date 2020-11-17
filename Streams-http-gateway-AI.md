@@ -28,6 +28,8 @@ Configure the streams-gateway:
 Set the device_names to whitelist the values specified in the configuration file of the Devices.
 Change port, node, mwm, local_pow if needed
 
+**The device name in config.json will be needed in the board configuration so take note of this value**
+
 
 ## Runnig the Examples
 
