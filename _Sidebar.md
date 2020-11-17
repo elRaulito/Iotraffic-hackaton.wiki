@@ -7,7 +7,7 @@
 * Software
   * [Streams-http-gateway](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Streams-http-gateway-AI)
   * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-AI)
-  * MypersonalAI
+  * [MypersonalAI](https://github.com/elRaulito/Iotraffic-hackaton/wiki/My-personal-AI)
   * Firmware
     * Build and flash
     * Code analyze
