@@ -38,4 +38,9 @@ This can be used to detect:
 
 AIcam is the first component of a smart city, a camera capable of detecting and store the data collected in the Tangle of IOTA.
 
+The second component is IoTraffic, a hub capable of driving traffic light according to the number of cars in the streets and capable of calling an ambulance in case of accident. Iotraffic reads the data on the tangle and behaves according to them.
+
+Finally an autovelox capable of detecting the speed of an object and posting the picture of the object to the tangle with the data of the speed.
+
+Fasten your seatbelts, let's code.
 
