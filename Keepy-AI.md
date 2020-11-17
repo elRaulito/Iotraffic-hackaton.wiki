@@ -62,3 +62,17 @@ Finally, run Keepy!
 You can now send POST/GET requests with your sensors data formatted with the I2T Standard to Keepy. Check the Endpoints section coming next to learn more about it.
 
 `http://YOUR_KEEPY_HOST:3002/messages`
+
+## AICAM
+
+AIcam will send REST requests to Keepy, the code will be structured like this:
+
+```
+POST /messages HTTP/1.1
+Host: localhost:3002
+Content-Type: application/json
+
+{ "iot2tangle": 
+[ { "sensor":"Address", "data": [ { "name": "Tangle vida" } ] } ,
+{"sensor": "Camera","data":[{"cars":"2","pedestrians":"3","scooters":"0","accidents":"0"}]}], "device": "YOURDEVICE_ID_IN_CONFIG.JS_FILE", "timestamp": 0  }
+```
