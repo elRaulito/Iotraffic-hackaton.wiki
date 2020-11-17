@@ -9,7 +9,7 @@ This project is not intended just as experiment, it could have a deep impact in 
 
 As ecosystem for the AI it is used **Tensorflow**, if you are new to AI and machine learning there are tons of videos and papers that can help you to understand how it works, you don't need to fully understand AI to build and run this project.
 
-**IOTA **_streams _are used to pubbish data in the ledger and get them back, in this way we can simulate a cloud database. As for the AI you don't need to fully understand IOTA protocol to run this project. This wiki is intended as detailed guide to fully understand the vision of the project.
+**IOTA ** _streams_ are used to pubbish data in the ledger and get them back, in this way we can simulate a cloud database. As for the AI you don't need to fully understand IOTA protocol to run this project. This wiki is intended as detailed guide to fully understand the vision of the project.
 
 ## The Problem
 
