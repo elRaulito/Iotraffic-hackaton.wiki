@@ -1,0 +1,1 @@
+If you want more detailed informations regarding keepy, check the official page [here](https://github.com/iot2tangle/Keepy).
