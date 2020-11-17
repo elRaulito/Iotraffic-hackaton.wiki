@@ -1,6 +1,6 @@
 ## [HOME](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Home)
 
-## AIcam
+## [AIcam](https://github.com/elRaulito/Iotraffic-hackaton/wiki/AICAM)
 * Hardware
   * BOM
   * Connections
