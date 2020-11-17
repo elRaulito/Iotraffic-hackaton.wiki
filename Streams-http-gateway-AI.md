@@ -1,4 +1,4 @@
-If you want more detailed informations regarding streams-http-gateway, check the official page [here](https://github.com/iot2tangle/Streams-http-gateway).
+If you want more detailed informations regarding streams-http-gateway, check the official page [here](https://github.com/iot2tangle/Streams-http-gateway). The following information comes from the official documentation.
 
 ## Preparation
 Install Rust if you don't have it already, find the instructions here https://www.rust-lang.org/tools/install
