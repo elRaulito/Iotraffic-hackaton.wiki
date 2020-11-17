@@ -69,10 +69,11 @@ AIcam will send REST requests to Keepy, the code will be structured like this:
 
 ```
 POST /messages HTTP/1.1
-Host: localhost:3002
+Host: <KEEPY_IP>:3002
 Content-Type: application/json
 
 { "iot2tangle": 
 [ { "sensor":"Address", "data": [ { "name": "Tangle vida" } ] } ,
-{"sensor": "Camera","data":[{"cars":"2","pedestrians":"3","scooters":"0","accidents":"0"}]}], "device": "YOURDEVICE_ID_IN_CONFIG.JS_FILE", "timestamp": 0  }
+{"sensor": "Camera","data":[{"cars":"2","pedestrians":"3","scooters":"0","accidents":"0"}]}],
+ "device": "YOURDEVICE_ID_IN_CONFIG.JS_FILE", "timestamp": 0  }
 ```
