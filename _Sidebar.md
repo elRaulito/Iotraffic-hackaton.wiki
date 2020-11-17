@@ -1,6 +1,6 @@
-Home
+# HOME
 
-# AIcam
+## AIcam
 * Hardware
   * BOM
   * Connections
