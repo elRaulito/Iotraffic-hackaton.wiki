@@ -1,0 +1,3 @@
+At the startup the ESP32 will start its own wifi, anyone with the password can connects to it and set the parameters using a webapp as dashboard. When the Autovelox is activated from the dashboard, the esp32 will connect to the wifi and start communicating with Keepy, posting data on the tangle. ESP32 is a 2 core micro-controller, therefore it is possible to execute two tasks in parallel like controlling the ultrasonic sensor output and sending data to keepy.
+
+![Flowchart](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/Flowcharts/autovelox.png)
