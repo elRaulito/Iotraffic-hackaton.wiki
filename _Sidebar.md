@@ -33,6 +33,6 @@
   * [Streams-http-gateway](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Streams-Autovelox)
   * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-autovelox)
   * Firmware
-    * Build and flash
+    * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-autovelox)
     * Code analyze
 * Let's go
