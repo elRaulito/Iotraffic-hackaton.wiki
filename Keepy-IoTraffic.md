@@ -66,3 +66,11 @@ You can now send POST/GET requests with your sensors data formatted with the I2T
 `http://YOUR_KEEPY_HOST:3002/messages`
 
 ## IoTraffic
+
+IoTraffic will get the data regarding the traffic from Keepy. The requests sent from ESP32 to Keepy has the following configuration:
+
+```
+GET /messages?channelId=<YOUR_CHANNEL_ID_OF_STREAMS>&limit=5 HTTP/1.1
+Host: <YOUR_KEEPY_IP>:3002
+Content-Type: application/json
+```
