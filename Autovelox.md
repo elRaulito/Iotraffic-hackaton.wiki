@@ -11,3 +11,5 @@ Measuring the time of the echo pulse it is possible to evaluate the distance of 
 Resolution of esp32 in time is capable of measuring fraction of cm of distance, for other application a microcontroller with a clock speed higher could be used to achieve the capability of measuring small distances.
 
 ![Timing ultrasonic](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/Autovelox/timing_graph.PNG)
+
+The limit of ultrasonic sensor is the surface of the object, curved object may give wrong measurements. A mean average digital filter is applied to the incoming data, in this way any spike is filtered and avoided.
