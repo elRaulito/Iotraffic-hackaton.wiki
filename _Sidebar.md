@@ -19,7 +19,6 @@
   * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM-IOTRAFFIC)
   * Connections
 * Software
-  * Streams-http-gateway
   * Keepy
   * Firmware
     * Build and flash
