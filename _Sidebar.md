@@ -17,7 +17,7 @@
 ## [IoTraffic](https://github.com/elRaulito/Iotraffic-hackaton/wiki/IOTRAFFIC)
 * Hardware
   * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM-IOTRAFFIC)
-  * Connections
+  * [Connections](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Connections-IoTraffic)
 * Software
   * Keepy
   * Firmware
