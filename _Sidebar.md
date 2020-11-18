@@ -30,7 +30,7 @@
   * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM-AUTOVELOX)
   * [Connections](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Connections-autovelox)
 * Software
-  * Streams-http-gateway
+  * [Streams-http-gateway](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Streams-Autovelox)
   * Keepy
   * Firmware
     * Build and flash
