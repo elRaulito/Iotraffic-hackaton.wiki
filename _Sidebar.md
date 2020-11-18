@@ -28,7 +28,7 @@
 ## [Autovelox](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Autovelox)
 * Hardware
   * [BOM](https://github.com/elRaulito/Iotraffic-hackaton/wiki/BOM-AUTOVELOX)
-  * Connections
+  * [Connections](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Connections-autovelox)
 * Software
   * Streams-http-gateway
   * Keepy
