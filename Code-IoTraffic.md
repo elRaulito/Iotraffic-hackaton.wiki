@@ -4,3 +4,12 @@ At the startup the ESP32 will start its own wifi, anyone with the password can c
 
 ![Flowchart](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/Flowcharts/Iotraffic.png)
 
+## Libraries
+
+Libraries used in this project are:
+
+* connect.h With the functions to connect as AP or STA 
+* fetch.h With the functions to send REST requests
+* server.h With the endpoints of the offline server of the dashboard
+* tasks.h With the functions of the tasks, the traffic light control and the function that fetches information from the tangle
+
