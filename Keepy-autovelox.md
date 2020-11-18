@@ -62,3 +62,19 @@ Finally, run Keepy!
 You can now send POST/GET requests with your sensors data formatted with the I2T Standard to Keepy. Check the Endpoints section coming next to learn more about it.
 
 `http://YOUR_KEEPY_HOST:3002/messages`
+
+## Autovelox
+
+Autovelox will send the data to the tangle using keepy, the structure of the REST request is:
+
+```
+POST /messages HTTP/1.1
+Host: <KEEPY_IP>:3002
+Content-Type: application/json
+
+{ "iot2tangle": 
+[ { "sensor":"Address", "data": [ { "name": "Tangle street" } ] } ,
+{ "iot2tangle": [ { "sensor":"Address", "data": [ { "name": "Iota street" } ] } ,{"sensor": "Camera","data":
+[{"photo":"<PICTURE_ENCODED_IN_BASE_64_DONE_BY_ESP32>","speed":"2 cm/s","limit":"1 cm/s", "fine" "100euro"}]}]
+ "device": "YOURDEVICE_ID_IN_CONFIG.JS_FILE", "timestamp": 0  }
+```
