@@ -13,3 +13,5 @@ Resolution of esp32 in time is capable of measuring fraction of cm of distance, 
 ![Timing ultrasonic](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/Autovelox/timing_graph.PNG)
 
 The limit of ultrasonic sensor is the surface of the object, curved object may give wrong measurements. A mean average digital filter is applied to the incoming data, in this way any spike is filtered and avoided.
+
+The speed of the object, the picture (compressed) and the limit speed parameter chosen by the user will be pubblished on the tangle if threeshold is reached.
