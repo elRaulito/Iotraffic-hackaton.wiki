@@ -6,5 +6,6 @@
 |LiPO battery 3.7V| [1578](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1578/5054539)|1| 7.95$|
 |LiPo battery charger|[1904](https://www.adafruit.com/product/1904)|1|6.95$|
 |3V Relay with optocoupler|[3QC3F-03VDC](https://www.banggood.com/it/BESTEP-1-Channel-3_3V-Low-Level-Trigger-Relay-Module-Optocoupler-Isolation-Terminal-p-1355736.html?utm_source=googleshopping&utm_medium=cpc_organic&gmcCountry=IT&utm_content=minha&utm_campaign=minha-it-it-pc&currency=EUR&createTmp=1&cur_warehouse=CN)|1|3$|
+|LDO 3.3V|[TPS75933](https://www.digikey.com/en/products/detail/texas-instruments/TPS75933KC/416752)|1|6$|
 
 You can also buy the Relay and the optocoupler (TLP621) divided, if you want to build it by your own.
