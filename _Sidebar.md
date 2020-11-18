@@ -21,7 +21,7 @@
 * Software
   * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-IoTraffic)
   * Firmware
-    * Build and flash
+    * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-IoTraffic)
     * Code analyze
 * Let's go
 
