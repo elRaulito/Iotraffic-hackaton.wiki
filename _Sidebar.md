@@ -35,4 +35,4 @@
   * Firmware
     * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-autovelox)
     * [Code analyze](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Code-Autovelox)
-* Let's go
+* [Let's go](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Run-Autovelox)
