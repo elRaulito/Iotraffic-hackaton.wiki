@@ -34,5 +34,5 @@
   * [Keepy](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Keepy-autovelox)
   * Firmware
     * [Build and flash](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Build-autovelox)
-    * Code analyze
+    * [Code analyze](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Code-Autovelox)
 * Let's go
