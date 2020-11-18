@@ -40,7 +40,7 @@ This can be used to detect:
 
 The second component is [IoTraffic](https://github.com/elRaulito/Iotraffic-hackaton/wiki/IOTRAFFIC), a hub capable of driving traffic light according to the number of cars in the streets and capable of calling an ambulance in case of accident. Iotraffic reads the data on the tangle and behaves according to them.
 
-Finally an autovelox capable of detecting the speed of an object and posting the picture of the object to the tangle with the data of the speed.
+Finally an [autovelox](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Autovelox) capable of detecting the speed of an object and posting the picture of the object to the tangle with the data of the speed.
 
 Fasten your seatbelts, let's code.
 
