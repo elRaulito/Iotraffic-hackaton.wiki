@@ -44,7 +44,7 @@ Finally an [autovelox](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Auto
 
 Here a video that explains the concept and has a live demo at the end.
 
-[![Preview](https://img.youtube.com/vi/_9_DN2_3QCk/0.jpg)](https://youtu.be/_9_DN2_3QCk)
+[![Preview](https://github.com/elRaulito/Iotraffic-hackaton/blob/main/images/preview.PNG](https://youtu.be/_9_DN2_3QCk)
 
 Fasten your seatbelts, let's code.
 
