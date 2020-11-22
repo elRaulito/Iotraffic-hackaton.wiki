@@ -42,5 +42,9 @@ The second component is [IoTraffic](https://github.com/elRaulito/Iotraffic-hacka
 
 Finally an [autovelox](https://github.com/elRaulito/Iotraffic-hackaton/wiki/Autovelox) capable of detecting the speed of an object and posting the picture of the object to the tangle with the data of the speed.
 
+Here a video that explains the concept and has a live demo at the end.
+
+[![Preview](https://img.youtube.com/vi/_9_DN2_3QCk/0.jpg)](https://youtu.be/_9_DN2_3QCk)
+
 Fasten your seatbelts, let's code.
 
