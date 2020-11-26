@@ -36,7 +36,7 @@ This can be used to detect:
 * traffic 
 * crimes
 
-[AICam](https://github.com/elRaulito/Iotraffic-hackaton/wiki/AICAM) is the first component of a **smart city**, a camera capable of detecting and store the data collected in the Tangle of IOTA.
+[AICam](https://github.com/elRaulito/Iotraffic-hackaton/wiki/AICAM) is the first component of a **smart city**, a camera that thanks to AI is capable of detecting and store the traffic data collected in the Tangle of IOTA.
 
 The second component is [IoTraffic](https://github.com/elRaulito/Iotraffic-hackaton/wiki/IOTRAFFIC), a hub capable of driving traffic light according to the number of cars in the streets and capable of calling an ambulance in case of accident. Iotraffic reads the data on the tangle and behaves according to them.
 
